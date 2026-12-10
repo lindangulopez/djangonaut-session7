@@ -1,0 +1,49 @@
+{
+  "@context": "https://w3id.org/codemeta/4.0",
+  "type": "SoftwareSourceCode",
+  "name": "Djangonaut Space, Session 7: plan and progress site",
+  "description": "My plan and progress site as a Djangonaut in Djangonaut Space, Session 7 (12 October to 6 December 2026), an eight-week group mentoring programme for people who want to contribute to Django. My team's project is Accessibility / Django. The MkDocs site covers the learning path (tutorials first, then the Django ORM and accessibility), the two contribution tracks, a reading list of guides to Django tickets, and a GeoDjango track with PostgreSQL, PostGIS and QGIS.",
+  "author": [
+    {
+      "type": "Person",
+      "id": "https://orcid.org/0009-0009-5689-7148",
+      "givenName": "Linda",
+      "familyName": "Angulo Lopez"
+    }
+  ],
+  "license": "https://spdx.org/licenses/MIT",
+  "copyrightHolder": {
+    "type": "Person",
+    "id": "https://orcid.org/0009-0009-5689-7148",
+    "givenName": "Linda",
+    "familyName": "Angulo Lopez"
+  },
+  "copyrightYear": 2026,
+  "codeRepository": "https://github.com/lindangulopez/djangonaut-session7",
+  "url": "https://lindangulopez.github.io/djangonaut-session7/",
+  "documentation": "https://lindangulopez.github.io/djangonaut-session7/",
+  "issueTracker": "https://github.com/lindangulopez/djangonaut-session7/issues",
+  "archivedAt": "https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/lindangulopez/djangonaut-session7",
+  "dateCreated": "2026-10-13",
+  "dateModified": "2026-12-10",
+  "developmentStatus": "https://www.repostatus.org/#active",
+  "programmingLanguage": [
+    "Markdown"
+  ],
+  "runtimePlatform": "Python 3",
+  "softwareRequirements": [
+    "mkdocs==1.6.1",
+    "mkdocs-material==9.7.7",
+    "pymdown-extensions==11.0.1",
+    "mkdocs-redirects==1.2.2"
+  ],
+  "keywords": [
+    "Djangonaut Space",
+    "Django",
+    "Django ORM",
+    "accessibility",
+    "GeoDjango",
+    "open source contribution",
+    "MkDocs"
+  ]
+}
