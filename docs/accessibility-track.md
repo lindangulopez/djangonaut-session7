@@ -134,7 +134,9 @@ Checked again on 22 November, 11:44 Paris time: still not live. The page came st
 
 What I learned: the approval that merges is the one from someone with write access. Kanishk's review in October counted, but it could not merge. Waiting four weeks for that second look is normal, not a sign that something is wrong.
 
-Next: once the site is deployed, check the form on my phone (the e-mail keyboard), in the developer tools (**F12**) and with Orca, and fill in the "After" column of [What I heard](#what-i-heard). Then delete the branch `contact-email-input-autocomplete` on my fork.
+**12 December: live.** The [contact form](https://www.djangoproject.com/contact/foundation/) now renders `type="email"` with `autocomplete="email"` on E-mail, and `autocomplete="name"` on Name. I do not know the day it was deployed, only that it was between 22 November and 12 December.
+
+Next: check the form on my phone (the e-mail keyboard), in the developer tools (**F12**) and with Orca, and fill in the "After" column of [What I heard](#what-i-heard). Then delete the branch `contact-email-input-autocomplete` on my fork.
 
 ## Plan, 19 November 2026: follow #2904, do #2929
 
@@ -201,6 +203,20 @@ git push origin pyproject-license-urls
 `Refs`, not `Fixed`: the issue covers more than this pull request, so it must stay open. In the pull request template, tick the AI Assistance Disclosure box, and no co-author line in the commit (see the [24 October update](#update-24-october-2026-first-review)).
 
 **Update, 22 November 2026: pull request opened.** [Pull request #2977](https://github.com/django/djangoproject.com/pull/2977), "Refs #2929 -- Added license and project URLs to pyproject.toml.", is the diff above: one file, six lines. Before branching I synced my fork's `main` with upstream, since it was behind after the #2904 merge. `uv lock --check` passed and the lock file did not change. The pre-commit checks passed too, including `pyproject-fmt`. I am the only author of the commit, and I ticked the "AI tools were used" box in the description. On GitHub all four checks passed: tests, prek and the two image builds. I asked Kanishk and Sarah for a review. Next: answer the review, then step 2, the `CONTRIBUTING.md` outline.
+
+##### Update, 12 December 2026: ready for a maintainer
+
+[Pull request #2977](https://github.com/django/djangoproject.com/pull/2977) is still open. Since it was opened:
+
+- 22 November: Kanishk approved it. His approval is read-only, so it cannot merge.
+- 24 November: Adam ([@adamzap](https://github.com/adamzap)) asked which AI tools I had used. I had ticked the box without naming them.
+- 29 November: I told him the details were in the description: Claude Code, to scope the change and check it.
+- 3 December: Sarah added the Djangonaut Space label.
+- 12 December: I [commented](https://github.com/django/djangoproject.com/pull/2977#issuecomment-7649577224) to ask Adam if the disclosure covers what he needed, and to say the pull request is ready for a maintainer's review. The checks are green and there are no conflicts.
+
+What I learned: ticking the AI box is half of the disclosure. Name the tool and what it did when you open the pull request, and the reviewer does not have to ask.
+
+Next: wait for a maintainer. Once it is merged, I open the `codemeta.json` pull request (step 4).
 
 #### Step 2: the `CONTRIBUTING.md` outline
 
