@@ -274,7 +274,7 @@ I used Claude Code to draft the file and run these checks, and I disclosed it in
 
 Next:
 
-- [ ] Convert #3035 to a draft, and say in its description that it waits for #2977.
+- [x] Convert #3035 to a draft, and say in its description that it waits for #2977. Done 20 December.
 - [ ] Open the `archivedAt` link in the browser. The automated request was refused (403).
 - [ ] Once #2977 is merged, compare the file with the merged `pyproject.toml`, then mark #3035 ready for review.
 
