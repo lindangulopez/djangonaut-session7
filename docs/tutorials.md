@@ -36,6 +36,6 @@ Output of the week: a short note, in my own words, on what `migrate` does betwee
 
 ## Where the code lives
 
-The polls project goes in my fork of [django-local-test](https://github.com/lindangulopez/django-local-test), so that the same project can later run against a local copy of Django. See [Setup](setup.md).
+The polls project has its own repository, [djangotutorial](https://github.com/lindangulopez/djangotutorial): the eight parts, the reusable `django-polls` app and the models demo. My fork of [django-local-test](https://github.com/lindangulopez/django-local-test) is for something else, reproducing Django tickets against a local copy of Django. See [Setup](setup.md).
 
 If the tutorials take longer than four weekends, they keep the priority and the contribution gets smaller. See [Learning path](learning-path.md).
