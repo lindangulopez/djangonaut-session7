@@ -162,7 +162,7 @@ On 19 November Kanishk answered [issue #2929](https://github.com/django/djangopr
 | --- | --- | --- | --- |
 | 1 | `pyproject.toml`: add `license` and `[project.urls]` | Opened 22 Nov: [#2977](https://github.com/django/djangoproject.com/pull/2977) | None: "nothing to discuss there" |
 | 2 | An outline of `CONTRIBUTING.md`, as a comment on the issue | Posted 22 Nov: [comment](https://github.com/django/djangoproject.com/issues/2929#issuecomment-7078365942) | None |
-| 3 | `CONTRIBUTING.md`, a separate file | Drafted 20 Dec on a local branch; opens after we agree on the outline | The outline |
+| 3 | `CONTRIBUTING.md`, a separate file | Opened 20 Dec: [#3036](https://github.com/django/djangoproject.com/pull/3036) | Agree on the content in review |
 | 4 | `codemeta.json`, generated from `pyproject.toml` | Opened 20 Dec: [#3035](https://github.com/django/djangoproject.com/pull/3035) | To merge after step 1 |
 | – | `AUTHORS` and `CITATION.cff` | Parked | Later, if at all |
 
@@ -238,13 +238,13 @@ The two questions are real: I don't know whether this repository wants Django's 
 
 **Update, 22 November 2026: outline posted.** I posted [the outline on issue #2929](https://github.com/django/djangoproject.com/issues/2929#issuecomment-7078365942) at 12:19 Paris time, with a link to [pull request #2977](https://github.com/django/djangoproject.com/pull/2977) for part 1. The seven points are the ones above. I kept one question, "is there anything you'd add or drop?", and left out the one about commit style. Next: wait for Kanishk's answer, then write `CONTRIBUTING.md` to the shape we agree on (step 3).
 
-#### Step 3: `CONTRIBUTING.md`, once the outline is agreed
+#### Step 3: the `CONTRIBUTING.md` pull request
 
-**Update, 20 December 2026: drafted on a local branch.** The file is committed on the branch `add-contributing` in my local clone, commit 122efe36, not pushed. It is 62 lines, follows the seven points of the outline, and links to the README for setup, tests and git hooks. The outline has no answer yet, so the pull request waits.
+**Update, 20 December 2026: pull request opened.** [Pull request #3036](https://github.com/django/djangoproject.com/pull/3036), "Refs #2929 -- Added CONTRIBUTING.md.", adds one file of 62 lines. It follows the seven points of the outline, and links to the README for setup, tests and git hooks. The outline has no answer yet, so the content is to be agreed in the review. All four checks pass on GitHub.
 
 I used Claude Code to draft the file from my outline and to check it: the links work, and the 8 pre-commit checks run on the file and `prettier` pass.
 
-Some points go beyond the outline, so I will check them before proposing them:
+Some points go beyond the outline, so they are the ones to look at in the review:
 
 - Open an issue before a new feature or a large change.
 - Keep each change small, and add or update tests when the behaviour changes.
@@ -254,9 +254,8 @@ Some points go beyond the outline, so I will check them before proposing them:
 
 Next:
 
-- [ ] Review the text myself.
-- [ ] Agree on the outline with Kanishk, and ask if "wait to be assigned before you start" is the rule here. I did not find it written in the repository.
-- [ ] Adjust the text, rebase on `upstream/main`, push, and open the pull request: `Refs #2929 -- Added CONTRIBUTING.md.`
+- [ ] Agree on the content with Kanishk and the maintainers, and ask if "wait to be assigned before you start" is the rule here. I did not find it written in the repository.
+- [ ] Answer the review.
 
 #### Step 4: `codemeta.json`, once step 1 is merged
 
