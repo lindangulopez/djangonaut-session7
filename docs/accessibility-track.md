@@ -163,7 +163,7 @@ On 19 November Kanishk answered [issue #2929](https://github.com/django/djangopr
 | 1 | `pyproject.toml`: add `license` and `[project.urls]` | Opened 22 Nov: [#2977](https://github.com/django/djangoproject.com/pull/2977) | None: "nothing to discuss there" |
 | 2 | An outline of `CONTRIBUTING.md`, as a comment on the issue | Posted 22 Nov: [comment](https://github.com/django/djangoproject.com/issues/2929#issuecomment-7078365942) | None |
 | 3 | `CONTRIBUTING.md`, a separate file | After we agree on the outline | The outline |
-| 4 | `codemeta.json`, generated from `pyproject.toml` | After step 1 is merged | Step 1 merged |
+| 4 | `codemeta.json`, generated from `pyproject.toml` | Opened 20 Dec: [#3035](https://github.com/django/djangoproject.com/pull/3035) | To merge after step 1 |
 | – | `AUTHORS` and `CITATION.cff` | Parked | Later, if at all |
 
 #### Step 1: the `pyproject.toml` pull request
@@ -245,7 +245,7 @@ Every field below comes from `pyproject.toml`, `LICENSE` or the repository URL, 
 ```json
 {
   "@context": "https://w3id.org/codemeta/4.0",
-  "@type": "SoftwareSourceCode",
+  "type": "SoftwareSourceCode",
   "name": "djangoproject-com",
   "description": "Source code to djangoproject.com",
   "url": "https://www.djangoproject.com/",
@@ -253,7 +253,7 @@ Every field below comes from `pyproject.toml`, `LICENSE` or the repository URL, 
   "issueTracker": "https://github.com/django/djangoproject.com/issues",
   "license": "https://spdx.org/licenses/BSD-3-Clause",
   "copyrightHolder": {
-    "@type": "Organization",
+    "type": "Organization",
     "name": "Django Software Foundation"
   },
   "programmingLanguage": "Python",
@@ -263,6 +263,20 @@ Every field below comes from `pyproject.toml`, `LICENSE` or the repository URL, 
 ```
 
 Before the pull request: check it against the CodeMeta 4.0 context, and re-read the merged `pyproject.toml` in case the step 1 review changed something. Commit message: `Refs #2929 -- Added codemeta.json.` If `CONTRIBUTING.md` is merged by then, the last of the agreed pull requests can say `Fixed #2929` instead.
+
+**Update, 20 December 2026: pull request opened, ahead of step 1.** [Pull request #3035](https://github.com/django/djangoproject.com/pull/3035), "Refs #2929 -- Added codemeta.json.", adds one file of 17 lines. Kanishk had asked for it once [#2977](https://github.com/django/djangoproject.com/pull/2977) is merged, and #2977 is still open, so #3035 should be merged second. The two do not conflict.
+
+I used Claude Code to draft the file and run these checks, and I disclosed it in the pull request:
+
+- All 11 fields are recognised by the CodeMeta 4.0 context.
+- The name, description, URLs and licence match `pyproject.toml` in #2977.
+- The 8 pre-commit checks run on the file pass. The full set does not run on my machine, because `prettier` and `checkmake` fail to install; on GitHub, prek and the tests pass.
+
+Next:
+
+- [ ] Convert #3035 to a draft, and say in its description that it waits for #2977.
+- [ ] Open the `archivedAt` link in the browser. The automated request was refused (403).
+- [ ] Once #2977 is merged, compare the file with the merged `pyproject.toml`, then mark #3035 ready for review.
 
 What I am learning here: a good proposal shrinks in review. I asked for one pull request and four files; I am getting three pull requests, two files and a config change. Each one is easy to review and easy to say yes to.
 
